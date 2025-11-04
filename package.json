@@ -1,0 +1,20 @@
+{
+  "name": "porfolio_website",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/BogdanCerempei/Portfolio_Website#readme",
+  "bugs": {
+    "url": "https://github.com/BogdanCerempei/Portfolio_Website/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BogdanCerempei/Portfolio_Website.git"
+  },
+  "license": "ISC",
+  "author": "BogdanCerempei",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
